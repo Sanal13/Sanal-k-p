@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://amymakeovers.com/sitemap.xml
